@@ -32,8 +32,8 @@
 
 Contributing to the **Neural Network Compression Framework (NNCF)** for enhanced **OpenVINO™** inference and model quantization.
 
-- 🔗 [PR #4371 — Pass `ignored_scope` to SmoothQuant in PTQ pipeline](https://github.com/openvinotoolkit/nncf/pull/4371)
-- 🔗 [PR #4366 — `[TorchFX]` Do not propagate quantizers through non-agnostic `__getitem__` nodes](https://github.com/openvinotoolkit/nncf/pull/4366)
+- 🔗 [PR #4371 (Open) — Pass `ignored_scope` to SmoothQuant in PTQ pipeline](https://github.com/openvinotoolkit/nncf/pull/4371)
+- 🔗 [PR #4366 (Open) — `[TorchFX]` Do not propagate quantizers through non-agnostic `__getitem__` nodes](https://github.com/openvinotoolkit/nncf/pull/4366)
 - Working on quantization correctness, PTQ pipeline configuration, and TorchFX graph-level quantizer propagation
 
 ---
